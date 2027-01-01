@@ -15,7 +15,14 @@ const NAME = "Nishthu";
 const LINE_1 = "she asked what's in my heart";
 const LINE_2 = "so i let her look inside";
 const LINE_3 =  "in 90+ languages";
-const LINE_4 = "Happyy new year myy babyy🫀😘💎";
+const LINE_4 = "happyy new year myy babyy😘💎❤️";
+setTimeout(() => {
+  const old = say;
+  say = (t, a, o = {}) => {
+    old(t, a, o);
+    if (t.startsWith("it's ")) old(LINE_4, a, { dy: 120 });
+  };
+});
 // ===== everything below can stay as it is =====
 // all.js
 window.LETTER = [];
